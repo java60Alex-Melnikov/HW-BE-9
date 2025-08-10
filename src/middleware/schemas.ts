@@ -5,7 +5,7 @@ export const EmployeeSchema = z.object({
   fullName: z.string().min(1),
   avatar: z.union([z.url(), z.literal('')]),
   department: z.string().min(1),
-  birthDate: z.date(),
+  birthDate: z.iso.date(),
   salary: z.number().positive()
 });
 

@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
 import { ZodError } from 'zod';
-import { EmployeeAlreadyExistsError, EmployeeNotFoundError } from '../service/EmployeesServiceMap.js';
+import { EmployeeAlreadyExistsError, EmployeeNotFoundError } from '../service/EmployeesServiceMap.ts';
 
 function getZodMessage(error: ZodError): string {
   return error.issues.reduce((res: string, iss) => {
